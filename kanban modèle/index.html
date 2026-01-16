@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestionnaire de tâches</title>
+
+
+    <!-- link icon -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+    <!-- fond -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="main-window">
+    <!-- header -->
+    <div id="header">
+        <input id="input-txt" type="search" placeholder="Rechercher...">
+        <button id="chercher-btn">Submit</button>
+    </div>
+    <div class="kanban">
+        <div id="colum1">
+            <div class="kanban-column">
+                <div class="column-title">
+                    <!-- text + icone -->
+                        <div class="title-left">
+                            <i class="fa-solid fa-list-check"></i>À faire
+                        </div>
+                    <!-- button -->
+                        <div class="title-right">
+                            <button id="ajouter-a-faire" class="close-btn">+</button>
+                        </div>
+            </div>
+        <div id="tache-container" class="column-body"></div>
+    </div>
+</div>
+
+<div id="colum2">
+    <div class="kanban-column">
+        <div class="column-title">
+            <!-- text + icone -->
+                <div class="title-left">
+                    <i class="fa-solid fa-hourglass-start"></i>En cours
+                </div>
+
+                </div>
+                    <div id="enCours" class="column-body"></div>
+                </div>
+        </div>
+
+    <div id="colum3">
+        <div class="kanban-column">
+            <div class="column-title">
+                <!-- text + icone -->
+                <div class="title-left">
+                    <i class="fa-solid fa-flag-checkered"></i>Terminé
+                </div>
+                </div>
+                    <div id="terminee" class="column-body"></div>
+                </div>
+            </div>
+        </div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
